@@ -1,7 +1,7 @@
----@class ChattyLittleNpc_The_Burning_Crusade_voiceovers
-local ChattyLittleNpc_The_Burning_Crusade_voiceovers = _G["ChattyLittleNpc_The_Burning_Crusade_voiceovers"]
+---@class ChattyLittleNpc_The_Burning_Crusade_enUS_voiceovers
+local ChattyLittleNpc_The_Burning_Crusade_enUS_voiceovers = _G["ChattyLittleNpc_The_Burning_Crusade_enUS_voiceovers"]
 
-ChattyLittleNpc_The_Burning_Crusade_voiceovers.Voiceovers = {
+ChattyLittleNpc_The_Burning_Crusade_enUS_voiceovers.Voiceovers = {
     '10000_Comp.ogg',
     '10000_Desc.ogg',
     '10000_Prog.ogg',
@@ -7232,7 +7232,7 @@ ChattyLittleNpc_The_Burning_Crusade_voiceovers.Voiceovers = {
     '9999_Prog.ogg',
 }
 
-ChattyLittleNpc_The_Burning_Crusade_voiceovers.VoiceoverDurations = {
+ChattyLittleNpc_The_Burning_Crusade_enUS_voiceovers.VoiceoverDurations = {
     ["10000_Comp.ogg"] = 13.27,
     ["10000_Desc.ogg"] = 23.14,
     ["10000_Prog.ogg"] = 6.52,
